@@ -123,10 +123,15 @@
       var correct = active.answers[i] === q.a;
       return '<div class="sp-feedback ' + (correct ? "good" : "bad") + '"><strong>' + (i + 1) + '. ' + (correct ? "Correto." : "Resposta correta: " + q.o[q.a] + ".") + '</strong> ' + q.why + '</div>';
     }).join("");
-    document.getElementById("englishQuizFeedback").innerHTML =
+    var feedbackHtml =
       '<div class="sp-feedback ' + (percentage >= 70 ? "good" : "bad") + '"><strong>Resultado: ' + score + '/' + active.questions.length + ' (' + percentage + '%).</strong> ' +
       (percentage >= 70 ? "Muito bem! Continue praticando." : "Revise as explicações e tente novamente.") + '</div>' + explanations;
+    var quizTitle = active.id === "final" ? "Avaliação final — resultado" : months[Number(active.id) - 1].title + " — resultado";
     render();
+    var runner = document.getElementById("englishQuizRunner");
+    runner.innerHTML = '<div class="sp-dashboard-head"><h2>' + quizTitle + '</h2></div>' + feedbackHtml +
+      '<button type="button" class="sp-secondary" id="englishQuizCloseResult">Fechar resultado</button>';
+    document.getElementById("englishQuizCloseResult").addEventListener("click", function () { runner.innerHTML = ""; });
     active = null;
   }
   window.EnglishAssessments = {
