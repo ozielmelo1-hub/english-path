@@ -15,6 +15,7 @@ main{padding:24px 18px 60px}.topgrid{display:grid;grid-template-columns:1.3fr .7
 @media(max-width:760px){.topgrid{grid-template-columns:1fr}.routine{grid-template-columns:1fr 1fr}.hero{padding-top:34px}.toolbar{align-items:stretch}.search{max-width:none;width:100%}.day{grid-template-columns:25px 1fr}.daytype{grid-column:2}.month-head{align-items:flex-start;flex-direction:column}}
 @media print{.hero{background:#102a43!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.search,.actions,.btn{display:none!important}.week-body{display:block!important}.week-card{break-inside:avoid}.panel,.month-card,.week-card{box-shadow:none}}
 </style>
+  <link rel="stylesheet" href="platform.css">
 </head>
 <body>
 <header class="hero">
@@ -65,7 +66,7 @@ main{padding:24px 18px 60px}.topgrid{display:grid;grid-template-columns:1.3fr .7
     <strong>Uma meta realista:</strong> em seis meses e com prática consistente, o objetivo é desenvolver uma base funcional para conversas cotidianas, com fundamentos de nível A1 e avanço em direção ao A2. O resultado depende da regularidade, da prática oral e da exposição ao inglês; fluência não é garantida por um prazo fixo.
   </div>
   <div class="footer-note" style="background:#eef7f6;border-color:#cce7e2;color:#245b56">
-    <strong>Como seu progresso é salvo:</strong> as marcações ficam armazenadas neste navegador e neste dispositivo. Se abrir o curso em outro celular ou computador, o progresso não será sincronizado automaticamente. O conteúdo do curso pode ser publicado em um site estático.
+    <strong>Seu progresso:</strong> sem login, as marcações ficam neste dispositivo. Depois de conectar sua conta, o progresso será sincronizado entre seus dispositivos.
   </div>
 </main>
 <footer class="footer">Curso de Inglês • Plano de 26 semanas • Estude com constância, pratique em voz alta e revise seus erros.</footer>
@@ -119,6 +120,7 @@ function updateProgress(){
   document.getElementById("doneCount").textContent=n;
   document.getElementById("progressFill").style.width=percent+"%";
   document.getElementById("progressText").textContent=percent===100?"Parabéns! Você concluiu o roteiro de 26 semanas.":`${percent}% concluído. Continue no seu ritmo; consistência vale mais que pressa.`;
+  window.dispatchEvent(new CustomEvent("course:progress-changed"));
 }
 function applySearch(){
   const q=document.getElementById("search").value.trim().toLowerCase();
@@ -135,10 +137,16 @@ function applySearch(){
 document.getElementById("search").addEventListener("input",applySearch);
 document.getElementById("resetBtn").addEventListener("click",()=>{
   if(confirm("Tem certeza de que deseja apagar todas as marcações deste navegador?")){
-    completed.clear();localStorage.removeItem(KEY);render();
+    completed.clear();localStorage.removeItem(KEY);if(window.EnglishAssessments)window.EnglishAssessments.reset();render();
   }
 });
 render();
 </script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js"></script>
+<script src="supabase-config.js"></script>
+<script src="english-assessments.js"></script>
+<script src="course-adapter.js"></script>
+<script src="platform.js"></script>
 </body>
 </html>
