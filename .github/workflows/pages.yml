@@ -30,7 +30,6 @@ jobs:
           node --check platform.js
           node --check course-adapter.js
           node --check english-assessments.js
-          node --check supabase-config.js
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
