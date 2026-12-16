@@ -1,0 +1,59 @@
+
+.sp-account-btn{border:1px solid rgba(255,255,255,.35);background:#fff;color:#17324b;border-radius:999px;padding:9px 15px;font:700 13px/1.2 system-ui,sans-serif;cursor:pointer;box-shadow:0 5px 16px rgba(0,0,0,.12);margin:8px 0 0}
+.top-actions .sp-account-btn{margin:0;background:#172b4d;color:#fff;border-color:#172b4d}
+.sp-account-btn:hover{filter:brightness(.96)}
+.sp-dashboard{margin:18px 0 24px;padding:20px;background:#fff;border:1px solid #dbe4ee;border-radius:18px;box-shadow:0 10px 28px rgba(16,42,67,.07)}
+.sp-dashboard-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.sp-dashboard-head h2{margin:2px 0 0;font-size:1.2rem;color:#17324b}
+.sp-kicker{font-size:10px;font-weight:800;letter-spacing:.15em;color:#8b744d;text-transform:uppercase}
+.sp-sync{font-size:11px;color:#64748b;border-radius:999px;padding:6px 10px;background:#f1f5f9}
+.sp-sync.ok{background:#e8f7ef;color:#176b45}.sp-sync.warn{background:#fff6e5;color:#805b12}.sp-sync.err{background:#fff0ef;color:#9d302a}
+.sp-stat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+.sp-stat{background:#f7f9fc;border:1px solid #e7edf4;border-radius:12px;padding:12px}
+.sp-stat strong{display:block;font-size:1.35rem;color:#17324b}.sp-stat span{font-size:11px;color:#64748b}
+.sp-progress-track{height:9px;background:#e8eef4;border-radius:99px;overflow:hidden;margin:13px 0 7px}
+.sp-progress-fill{height:100%;width:0;background:linear-gradient(90deg,#0f766e,#6db9a9);transition:width .25s}
+.sp-dashboard-note{font-size:12px;color:#64748b;margin:8px 0 0}
+.sp-assessments{margin:24px 0;padding:20px;background:#fff;border:1px solid #dbe4ee;border-radius:18px;box-shadow:0 10px 28px rgba(16,42,67,.06)}
+.sp-assessments h2{margin:0 0 4px;color:#17324b;font-size:1.25rem}
+.sp-assessments-intro{margin:0 0 15px;color:#64748b;font-size:13px}
+.sp-quiz-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.sp-quiz-card{border:1px solid #e1e8f0;border-radius:13px;padding:13px;background:#fbfcfe}
+.sp-quiz-card strong{display:block;color:#17324b;font-size:13px}
+.sp-quiz-card small{display:block;color:#64748b;font-size:11px;margin:4px 0 10px}
+.sp-quiz-card button,.sp-quiz-submit{border:0;border-radius:9px;padding:9px 12px;background:#0f766e;color:#fff;font-weight:700;font-size:12px;cursor:pointer}
+.sp-quiz-card button:disabled{opacity:.5;cursor:not-allowed}
+.sp-quiz-result{font-size:11px;color:#176b45;font-weight:700}
+.sp-quiz-runner{margin-top:15px}
+.sp-question{padding:13px 0;border-top:1px solid #e9eef4}
+.sp-question strong{display:block;color:#17324b;font-size:13px;margin-bottom:8px}
+.sp-option{display:flex;gap:8px;align-items:flex-start;padding:8px 10px;margin:6px 0;border:1px solid #e1e8f0;border-radius:9px;font-size:12px;cursor:pointer}
+.sp-option input{margin-top:3px;accent-color:#0f766e}
+.sp-feedback{margin-top:12px;padding:12px;border-radius:10px;font-size:12px;background:#f1f5f9;color:#334155}
+.sp-feedback.good{background:#e8f7ef;color:#176b45}.sp-feedback.bad{background:#fff0ef;color:#9d302a}
+.sp-overlay{position:fixed;inset:0;background:rgba(13,27,42,.62);display:none;align-items:center;justify-content:center;padding:16px;z-index:9999}
+.sp-overlay.open{display:flex}
+.sp-modal{width:min(100%,520px);max-height:90vh;overflow:auto;background:#fff;border-radius:18px;padding:22px;box-shadow:0 24px 80px rgba(0,0,0,.25);color:#172b4d}
+.sp-modal-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+.sp-modal-head h2{font-size:20px;margin:0;color:#172b4d}
+.sp-close{border:0;background:#f1f5f9;border-radius:50%;width:34px;height:34px;font-size:20px;cursor:pointer;color:#334155}
+.sp-tabs{display:flex;gap:8px;margin:12px 0}
+.sp-tabs button{flex:1;border:1px solid #dbe4ee;background:#fff;border-radius:9px;padding:9px;cursor:pointer;color:#334155;font-weight:700}
+.sp-tabs button.active{background:#17324b;color:#fff;border-color:#17324b}
+.sp-form{display:grid;gap:11px}
+.sp-form label{display:grid;gap:5px;font-size:12px;font-weight:700;color:#475569}
+.sp-form input{width:100%;border:1px solid #cbd5e1;border-radius:9px;padding:11px;font:inherit;font-size:14px;color:#172b4d;background:#fff}
+.sp-form input:focus{outline:2px solid #b8dcd5;border-color:#0f766e}
+.sp-primary{border:0;background:#0f766e;color:#fff;border-radius:10px;padding:11px 14px;font-weight:800;cursor:pointer}
+.sp-secondary{border:1px solid #dbe4ee;background:#fff;color:#17324b;border-radius:10px;padding:10px 13px;font-weight:700;cursor:pointer}
+.sp-link{border:0;background:transparent;color:#0f766e;text-decoration:underline;padding:5px 0;cursor:pointer;font-size:12px}
+.sp-message{font-size:12px;padding:10px 12px;border-radius:9px;margin:10px 0;background:#f1f5f9;color:#334155}
+.sp-message.error{background:#fff0ef;color:#9d302a}.sp-message.success{background:#e8f7ef;color:#176b45}
+.sp-config{background:#fff6e5;color:#805b12;padding:12px;border-radius:10px;font-size:12px;margin:10px 0}
+.sp-user-box{border:1px solid #e1e8f0;background:#f8fafc;border-radius:12px;padding:13px;margin:10px 0}
+.sp-user-box p{font-size:12px;color:#64748b;margin:4px 0}
+.sp-modal-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.sp-certificate{margin-top:13px;padding:12px;border:1px solid #e7dcc4;border-radius:12px;background:#fffaf0;font-size:12px;color:#6c5427}
+.sp-certificate button{margin-top:8px}
+@media(max-width:700px){.sp-stat-grid{grid-template-columns:1fr 1fr}.sp-quiz-grid{grid-template-columns:1fr 1fr}.sp-dashboard,.sp-assessments{padding:15px}.sp-account-btn{font-size:12px;padding:8px 11px}}
+@media(max-width:420px){.sp-quiz-grid{grid-template-columns:1fr}.sp-stat-grid{grid-template-columns:1fr 1fr}}
