@@ -57,3 +57,17 @@
 .sp-certificate button{margin-top:8px}
 @media(max-width:700px){.sp-stat-grid{grid-template-columns:1fr 1fr}.sp-quiz-grid{grid-template-columns:1fr 1fr}.sp-dashboard,.sp-assessments{padding:15px}.sp-account-btn{font-size:12px;padding:8px 11px}}
 @media(max-width:420px){.sp-quiz-grid{grid-template-columns:1fr}.sp-stat-grid{grid-template-columns:1fr 1fr}}
+
+.sp-local-dashboard{margin:18px 0 24px}
+.sp-profile-row{margin-top:16px;display:grid;gap:7px}
+.sp-profile-row>label{font-size:12px;font-weight:800;color:#475569}
+.sp-profile-controls{display:flex;gap:8px;flex-wrap:wrap}
+.sp-profile-controls input{flex:1;min-width:170px;border:1px solid #cbd5e1;border-radius:9px;padding:10px 12px;font:inherit;font-size:14px;color:#172b4d;background:#fff}
+.sp-local-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}
+.sp-local-actions button,.sp-import-label{font:700 12px system-ui,sans-serif;cursor:pointer}
+.sp-import-label{display:inline-flex;align-items:center}
+.sp-local-notice{font-size:12px;padding:9px 11px;border-radius:9px;background:#f1f5f9;color:#334155;margin:10px 0}
+.sp-local-notice.success{background:#e8f7ef;color:#176b45}
+.sp-local-notice.error{background:#fff0ef;color:#9d302a}
+.sp-dashboard-note{font-size:12px;color:#64748b;margin:10px 0 0}
+@media(max-width:480px){.sp-profile-controls{flex-direction:column}.sp-profile-controls button{width:100%}.sp-local-actions>*{flex:1;justify-content:center;text-align:center}}
